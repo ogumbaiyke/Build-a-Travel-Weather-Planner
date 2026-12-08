@@ -1,10 +1,11 @@
-# Build-a-Travel-Weather-Planner
+# Build a Travel Weather Planner
 Use Python programming language to build a Travel Weather Planner application
 
 
-Objective: Fulfill the user stories below and get all the tests to pass to complete the project.
+## Objective: 
+Fulfill the user stories below and get all the tests to pass to complete the project.
 
-User Stories:
+### User Stories:
 
 You should create the following variables:
 distance_mi (a number representing the distance to travel in miles)
